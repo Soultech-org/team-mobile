@@ -1,0 +1,18 @@
+{
+  "name": "team-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo mobile settings module for the Soultech Engineering Ops Copilot",
+  "main": "src/settings.js",
+  "scripts": {
+    "test": "jest --testPathPattern=src",
+    "lint": "eslint src"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "jest": "^29.7.0"
+  }
+}
