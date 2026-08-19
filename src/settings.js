@@ -2,6 +2,7 @@ const DEFAULTS = {
   theme: "system",
   pushEnabled: true,
   analyticsEnabled: false,
+  reducedMotion: false,
 };
 
 function mergeSettings(overrides = {}) {
