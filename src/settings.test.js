@@ -6,10 +6,15 @@ describe("settings", () => {
       theme: "system",
       pushEnabled: true,
       analyticsEnabled: false,
+      locale: "en",
     });
   });
 
   test("rejects an invalid theme", () => {
     expect(() => mergeSettings({ theme: "neon" })).toThrow("invalid theme");
+  });
+
+  test("accepts a supported locale", () => {
+    expect(mergeSettings({ locale: "hr" }).locale).toBe("hr");
   });
 });
