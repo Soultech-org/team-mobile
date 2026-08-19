@@ -12,4 +12,8 @@ function mergeSettings(overrides = {}) {
   return next;
 }
 
-module.exports = { DEFAULTS, mergeSettings };
+function withHaptics(settings, hapticEnabled) {
+  return { ...settings, hapticEnabled: Boolean(hapticEnabled) };
+}
+
+module.exports = { DEFAULTS, mergeSettings, withHaptics };
